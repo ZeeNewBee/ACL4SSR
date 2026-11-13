@@ -103,9 +103,12 @@ DOMAIN-SUFFIX,copilot.microsoft.com
 # Groq相关
 DOMAIN,api.groq.com
 DOMAIN,console.groq.com
+DOMAIN-SUFFIX,groq.com
 
 # Together AI相关
 DOMAIN,api.together.xyz
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
 
 # Cursor相关
 DOMAIN-SUFFIX,cursor.com
@@ -123,6 +126,30 @@ DOMAIN-SUFFIX,mistral.ai
 
 # Azure AI相关
 DOMAIN-SUFFIX,ai.azure.com
+
+# 模型托管/API聚合相关
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,cerebras.ai
+
+# AIGC/AI工具相关
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,blackforestlabs.ai
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,phind.com
 
 # TRAE.ai（已注销）
 # DOMAIN-SUFFIX,traecdn.ai
